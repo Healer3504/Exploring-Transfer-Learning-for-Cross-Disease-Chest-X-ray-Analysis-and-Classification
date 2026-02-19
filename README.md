@@ -1,0 +1,2 @@
+# Exploring-Transfer-Learning-for-Cross-Disease-Chest-X-ray-Analysis-and-Classification
+Developed a transfer learning–based deep learning model for multi-class chest X-ray classification using an ensemble of DenseNet121 and Xception. Achieved 85.6% accuracy with strong precision–recall balance by fine-tuning pretrained networks, applying data augmentation, and optimizing training for robust medical image analysis.
